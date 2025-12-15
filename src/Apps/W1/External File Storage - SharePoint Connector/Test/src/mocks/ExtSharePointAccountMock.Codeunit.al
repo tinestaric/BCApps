@@ -71,6 +71,16 @@ codeunit 144580 "Ext. SharePoint Account Mock"
         AccTenantId := Value;
     end;
 
+    procedure UseGraphAPI(): Boolean
+    begin
+        exit(AccUseGraphAPI);
+    end;
+
+    procedure UseGraphAPI(Value: Boolean)
+    begin
+        AccUseGraphAPI := Value;
+    end;
+
     var
         AccName: Text[250];
         AccSharePointUrl: Text[250];
@@ -78,4 +88,5 @@ codeunit 144580 "Ext. SharePoint Account Mock"
         AccPassword: Text;
         AccTenantId: Guid;
         AccClientId: Guid;
+        AccUseGraphAPI: Boolean;
 }

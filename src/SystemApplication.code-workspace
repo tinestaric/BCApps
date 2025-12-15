@@ -1,25 +1,13 @@
 {
-	"folders": [
+	"folders": [		
 		{
-			"name": "Any",
-			"path": "Tools\\Test Framework\\Test Libraries\\Any"
+			"name": "External File Storage - SharePoint Connector",
+			"path": "Apps\\W1\\External File Storage - SharePoint Connector\\App"
 		},
 		{
-			"name": "Assert",
-			"path": "Tools\\Test Framework\\Test Libraries\\Assert"
-		},
-		{
-			"name": "Permissions Mock",
-			"path": "Tools\\Test Framework\\Test Libraries\\Permissions Mock"
-		},
-		{
-			"name": "Variable Storage",
-			"path": "Tools\\Test Framework\\Test Libraries\\Variable Storage"
-		},
-		{
-			"name": "TestRunner",
-			"path": "Tools\\Test Framework\\Test Runner"
-		},
+			"name": "External File Storage - SharePoint Connector - Test",
+			"path": "Apps\\W1\\External File Storage - SharePoint Connector\\Test"
+		},		
 		{
 			"name": "System Application",
 			"path": "System Application\\App"
@@ -32,5 +20,6 @@
 			"name": "System Application Tests",
 			"path": "System Application\\Test"
 		}
-	]
+	],
+	"settings": {}
 }
